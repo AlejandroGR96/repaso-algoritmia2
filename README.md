@@ -3,5 +3,7 @@
 ## Participante
 
 Alejandro Gomez Restrepo
+
 Clan: UBUNTU
+
 Celula: AMATERASU
